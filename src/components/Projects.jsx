@@ -20,7 +20,7 @@ export default function Projects() {
           <a href="https://github.com/gitJaco/web_project_api_full" target="_blank">
             GitHub
           </a>
-          <a href="https://jacopeth.twilightparadox.com" target="_blank">
+          <a href="https://jacojavascript.com/" target="_blank">
             Demo
           </a>
         </div>
